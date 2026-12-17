@@ -2,8 +2,8 @@
 ## SISTEM PENGGAJIAN SEKOLAH
 
 ### Identitas Mahasiswa
-- Nama: Toni Pakansa
-- NIM: 24.24.033025
+- Nama: Ahmad Maulandani Kevin
+- NIM: 24.24.033014
 - Program Studi: Informatika
 
 ### Deskripsi Program
